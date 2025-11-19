@@ -7,6 +7,7 @@ interface Task {
   id: number
   title: string
   description: string
+  type: string
   status: TaskStatus
   createdAt: string
   updatedAt: string
@@ -34,6 +35,7 @@ app.post('/task', async (req, res) => {
     data: {
       title: data.title,
       description: data.description,
+      type: data.type,
     }
   });
 
