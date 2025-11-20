@@ -35,7 +35,7 @@ app.post('/task', async (req, res) => {
     data: {
       title: data.title,
       description: data.description,
-      type: data.type,
+      tag: data.type,
     }
   });
 
